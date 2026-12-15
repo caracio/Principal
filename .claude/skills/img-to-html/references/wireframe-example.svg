@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" font-family="Helvetica, Arial, sans-serif">
+  <!-- Wireframe tipado de exemplo (etapa 1 da skill img-to-html).
+       Regra: cinza, sem cor da reference, posições aproximadas, TODO texto e elemento como tag tipada.
+       Cada <g id="..."> vira uma classe CSS no HTML (mesmo id = mesmo visual). -->
+  <style>
+    .r  { fill: #f2f2f2; stroke: #9a9a9a; stroke-width: 2; }
+    .lb { fill: #9a9a9a; font-size: 18px; }
+    .t  { fill: #444; font-size: 24px; }
+    .h1 { fill: #333; font-size: 40px; }
+    .h2 { fill: #333; font-size: 32px; }
+    .h3 { fill: #333; font-size: 28px; }
+  </style>
+  <rect width="1080" height="1920" fill="#fafafa"/>
+
+  <g id="card">
+    <rect class="r" x="60" y="60" width="960" height="1800" rx="8"/>
+    <text class="lb" x="76" y="86">card</text>
+
+    <g id="media">
+      <rect class="r" x="90" y="100" width="900" height="300"/>
+      <text class="lb" x="106" y="126">media</text>
+      <g id="nav">
+        <rect class="r" x="110" y="140" width="860" height="120"/>
+        <text class="lb" x="126" y="164">nav</text>
+        <text class="t" x="130" y="200">[btn3: [ico: círculo esquerdo]]</text>
+        <text class="t" x="600" y="200">[btn3: [ico: círculo direito]]</text>
+        <text class="t" x="130" y="240">[t3: SERVICEFLOW]</text>
+      </g>
+      <text class="t" x="110" y="340">[img: montanhas, neblina e floresta]</text>
+    </g>
+
+    <g id="hero">
+      <rect class="r" x="90" y="420" width="900" height="160"/>
+      <text class="lb" x="106" y="446">hero</text>
+      <text class="h1" x="120" y="500">[h1: ServiceFlow]</text>
+      <text class="t" x="120" y="555">[t2: …]</text>
+      <text class="t" x="840" y="555">[t3: v2.4]</text>
+    </g>
+
+    <g id="nav2">
+      <rect class="r" x="90" y="600" width="900" height="100"/>
+      <text class="lb" x="106" y="626">nav</text>
+      <text class="t" x="120" y="665">[lnk: Visão geral]</text>
+      <text class="t" x="320" y="665">[btn2: Tarefas]</text>
+      <text class="t" x="320" y="692">[ico: indicador]</text>
+      <text class="t" x="500" y="665">[lnk: Equipe]</text>
+      <text class="t" x="660" y="665">[lnk: Relatórios]</text>
+      <text class="t" x="870" y="665">[lnk: Ajustes]</text>
+    </g>
+
+    <g id="section">
+      <rect class="r" x="90" y="720" width="590" height="320"/>
+      <text class="lb" x="106" y="746">section</text>
+      <text class="t" x="120" y="790">[t3: HOJE]</text>
+      <text class="h3" x="120" y="840">[h3: 12 chamados abertos]</text>
+      <text class="t" x="120" y="900">[t2: …]</text>
+      <text class="t" x="120" y="940">[t2: …]</text>
+      <text class="t" x="120" y="980">[t2: …]</text>
+    </g>
+
+    <g id="rail">
+      <rect class="r" x="700" y="720" width="290" height="760"/>
+      <text class="lb" x="716" y="746">rail</text>
+      <g id="section2">
+        <rect class="r" x="720" y="770" width="250" height="160"/>
+        <text class="lb" x="736" y="796">section</text>
+        <text class="t" x="740" y="840">[t3: SLA MÉDIO]</text>
+        <text class="h2" x="740" y="885">[h2: 32m]</text>
+        <text class="t" x="740" y="915">[t3: −8% semana]</text>
+      </g>
+      <g id="section2-b">
+        <rect class="r" x="720" y="950" width="250" height="160"/>
+        <text class="lb" x="736" y="976">section</text>
+        <text class="t" x="740" y="1020">[t3: RESOLVIDOS]</text>
+        <text class="h2" x="740" y="1065">[h2: 380]</text>
+        <text class="t" x="740" y="1095">[t3: +12%]</text>
+      </g>
+      <g id="section2-c">
+        <rect class="r" x="720" y="1130" width="250" height="160"/>
+        <text class="lb" x="736" y="1156">section</text>
+        <text class="t" x="740" y="1200">[t3: SATISFAÇÃO]</text>
+        <text class="h2" x="740" y="1245">[h2: 92%]</text>
+        <text class="t" x="740" y="1275">[ico: gauge]</text>
+      </g>
+    </g>
+
+    <g id="section3">
+      <rect class="r" x="90" y="1060" width="590" height="200"/>
+      <text class="lb" x="106" y="1086">section</text>
+      <text class="h3" x="120" y="1130">[h3: Fila por prioridade]</text>
+      <text class="t" x="120" y="1180">[t2: …]</text>
+      <text class="t" x="120" y="1215">[t2: …]</text>
+    </g>
+
+    <g id="form">
+      <rect class="r" x="90" y="1280" width="590" height="200"/>
+      <text class="lb" x="106" y="1306">form</text>
+      <text class="t" x="120" y="1350">[t3: Novo chamado]</text>
+      <text class="t" x="120" y="1400">[inp: Descreva o problema…]</text>
+      <text class="t" x="120" y="1450">[btn: Cancelar]</text>
+      <text class="t" x="420" y="1450">[btn2: Abrir chamado]</text>
+    </g>
+
+    <g id="media2">
+      <rect class="r" x="90" y="1500" width="900" height="160"/>
+      <text class="lb" x="106" y="1526">media</text>
+      <text class="t" x="120" y="1570">[ico: dois pontos] [t3: AO VIVO]</text>
+      <text class="t" x="120" y="1620">[img: mapa com rotas luminosas]</text>
+    </g>
+
+    <g id="bar">
+      <rect class="r" x="90" y="1680" width="900" height="150"/>
+      <text class="lb" x="106" y="1706">bar</text>
+      <text class="t" x="120" y="1760">[ico: círculo] [t3: Início]</text>
+      <text class="t" x="420" y="1760">[btn3: [ico: espiral]]</text>
+      <text class="t" x="700" y="1760">[btn3: [ico: engrenagem]]</text>
+      <text class="t" x="120" y="1805">[btn3: [ico: folha]]</text>
+      <text class="t" x="420" y="1805">[btn3: [ico: sino]]</text>
+      <text class="t" x="700" y="1805">[btn3: [ico: perfil]]</text>
+    </g>
+  </g>
+</svg>
